@@ -1,0 +1,35 @@
+{
+  "file": "examples/synthetic_proposal.md",
+  "group_id": "G0001",
+  "submitter_from_filename": "",
+  "team_members": [
+    "Alex Example",
+    "Jordan Sample",
+    "Casey Demo"
+  ],
+  "proposal_title": "WardRound Compass",
+  "language": "english",
+  "reviewer_takeaway": "A focused medical-education proposal using synthetic inpatient charts; staff should mainly check that outputs remain educational and do not drift into clinical recommendations.",
+  "brief_summary": "The proposal describes an AI assistant that helps medical students practice pre-round preparation using synthetic patient charts. It would summarize chart excerpts and generate reflective checklists for faculty-supervised teaching exercises.",
+  "special_staff_attention": false,
+  "special_attention_reason": "",
+  "key_staff_checks": [
+    "Confirm that the prototype uses only synthetic data.",
+    "Ensure checklist outputs are framed as educational prompts rather than treatment advice.",
+    "Ask the group to define how faculty review will be demonstrated in the PoC."
+  ],
+  "problem_and_user": "The problem is that medical students may struggle to synthesize distributed chart information before rounds. The intended users are medical students and faculty tutors in simulation-based teaching.",
+  "proposed_ai_role": "The AI role is to extract and summarize information from synthetic chart excerpts and generate reflective preparation questions. The proposal explicitly avoids diagnosis or treatment recommendations.",
+  "poc_or_demo_direction": "A feasible PoC would use three synthetic inpatient cases, produce pre-round summaries and checklists, and compare outputs with faculty-created teaching checklists.",
+  "student_guidance_topics": [
+    "Keep the demo limited to synthetic cases.",
+    "State clear boundaries between educational summarization and clinical advice.",
+    "Include faculty review as part of the demonstrated workflow."
+  ],
+  "moodle_feedback_draft": "This is a focused and feasible medical-education idea. For the PoC, please keep the workflow limited to synthetic cases, clearly frame outputs as educational prompts rather than clinical recommendations, and show where faculty review occurs.",
+  "internal_notes": "Synthetic example output for public repository demonstration. Flags are limited because the proposal already addresses privacy and educational boundaries; human oversight remains worth reinforcing.",
+  "confidence": "high",
+  "flags": [
+    "human_oversight_needed"
+  ]
+}

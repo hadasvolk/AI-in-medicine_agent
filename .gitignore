@@ -1,0 +1,19 @@
+# Student proposal source files and generated extracts
+proposal_pdfs/*
+!proposal_pdfs/.gitkeep
+proposal_texts/*
+!proposal_texts/.gitkeep
+
+# Generated review outputs / prompt dumps may contain student data or local paths
+outputs/*
+!outputs/.gitkeep
+
+# Local task manifests may contain identifying filenames
+review_tasks.csv
+review_tasks.local.csv
+*.local.csv
+
+# Local/editor artifacts
+.DS_Store
+*.tmp
+*.log

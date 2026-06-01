@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/schemas/proposal_review.schema.json",
+  "title": "Human-supervised AI-in-medicine proposal review output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "file",
+    "group_id",
+    "submitter_from_filename",
+    "team_members",
+    "proposal_title",
+    "language",
+    "reviewer_takeaway",
+    "brief_summary",
+    "special_staff_attention",
+    "special_attention_reason",
+    "key_staff_checks",
+    "problem_and_user",
+    "proposed_ai_role",
+    "poc_or_demo_direction",
+    "student_guidance_topics",
+    "moodle_feedback_draft",
+    "internal_notes",
+    "confidence",
+    "flags"
+  ],
+  "properties": {
+    "file": {
+      "type": "string",
+      "description": "Local PDF file name or path reviewed. Avoid committing outputs that contain identifying real filenames."
+    },
+    "group_id": {
+      "type": "string"
+    },
+    "submitter_from_filename": {
+      "type": "string"
+    },
+    "team_members": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "proposal_title": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string",
+      "enum": ["hebrew", "english", "mixed", "other", "unreadable"]
+    },
+    "reviewer_takeaway": {
+      "type": "string",
+      "description": "One concise sentence that helps staff scan the proposal quickly."
+    },
+    "brief_summary": {
+      "type": "string",
+      "description": "One to two sentence neutral summary."
+    },
+    "special_staff_attention": {
+      "type": "boolean",
+      "description": "Workflow triage signal, not a project verdict."
+    },
+    "special_attention_reason": {
+      "type": "string",
+      "description": "Empty string if routine; otherwise why staff should inspect carefully."
+    },
+    "key_staff_checks": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "problem_and_user": {
+      "type": "string"
+    },
+    "proposed_ai_role": {
+      "type": "string"
+    },
+    "poc_or_demo_direction": {
+      "type": "string"
+    },
+    "student_guidance_topics": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "moodle_feedback_draft": {
+      "type": "string",
+      "description": "Short English draft comment for staff to review."
+    },
+    "internal_notes": {
+      "type": "string"
+    },
+    "confidence": {
+      "type": "string",
+      "enum": ["high", "medium", "low"]
+    },
+    "flags": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "file_or_submission_problem",
+          "team_info_unclear",
+          "healthcare_relevance_unclear",
+          "ai_role_unclear",
+          "scope_needs_narrowing",
+          "data_plan_needed",
+          "privacy_safety_ethics",
+          "human_oversight_needed",
+          "workflow_or_user_unclear",
+          "special_feasibility_risk"
+        ]
+      }
+    }
+  }
+}

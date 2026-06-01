@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Human-Supervised AI-in-Medicine Proposal Review Agent"
+message: "If you use this agent configuration or adapt it for educational research, please cite the repository and the associated manuscript when available."
+type: software
+authors:
+  - name: "AI-in-Medicine Course Team"
+version: "0.1.0"
+date-released: "2026-06-01"
+abstract: "A de-identified, human-supervised Pi agent configuration for first-pass review support of student AI-in-medicine project proposal PDFs. The framework emphasizes structured summaries, staff-facing triage, concise feedback drafts, restricted tool use, and preservation of human instructor authority."
+keywords:
+  - artificial intelligence
+  - medical education
+  - human-in-the-loop
+  - project-based learning
+  - AI agents
+license: MIT
